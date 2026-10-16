@@ -16,5 +16,8 @@
   },
   "engines": {
     "node": ">=18.0.0"
+  },
+  "optionalDependencies": {
+    "netease-mcp-music": "github:cxy242/netease-mcp-music#4599e3622eefcacfbe289ae6c22e6aca742f8a78"
   }
 }
